@@ -96,3 +96,28 @@ python scripts/fermentguard_prioritization.py
 python scripts/fermentguard_fermentation_stats.py
 python scripts/verify_acceptance_tests.py
 ```
+
+---
+
+## Limitations & Scientific Transparency
+
+- **Pending Candidates:** Six of the 14 candidate genes (`HAC1`, `OLE1`, `MSN4`, `GPD1`, `YAP1`, `CTT1`) remain explicitly flagged as **Pending Audit** with zero fabricated scores.
+- **Preliminary Scoring:** Populated gene scores require formal wet-lab HPLC confirmation and transcriptomic provenance auditing before strain-engineering deployment.
+- **Scale Context:** Analytical models represent bench-scale *S. cerevisiae* benchmarks and cannot directly predict pilot-scale bioreactor fluid dynamics without empirical validation.
+
+## Development Roadmap
+
+- [x] `GSE44863` dataset explorer, sensitivity-audited gene prioritization, 3D cellular explorer, Vitest & Python audit suite.
+- [ ] Complete source audit and scoring validation for the 6 remaining pending candidates.
+- [ ] Integrate automated `pytest` verification into GitHub Actions alongside Vitest.
+- [ ] Export reproducible Jupyter/Markdown research notebooks for each prioritized target.
+
+## Scientific References & Data Sources
+
+- **NCBI GEO Accession `GSE44863`:** Transcriptomic profiling of industrial vs. laboratory *Saccharomyces cerevisiae* strains under ethanol shock.
+- **Gay-Lussac Bioethanol Stoichiometry:** Theoretical maximum glucose-to-ethanol yield constraint ($0.511\ \text{g/g}$).
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
+
