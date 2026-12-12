@@ -1,0 +1,15 @@
+Gene,Direct_intervention_evidence,Ethanol_tolerance_evidence,Fermentation_performance_evidence,Independent_validation,Potential_tradeoffs,Evidence_confidence,Source_URL
+FPS1,FPS1 expression and deletion phenotypes have been investigated.,Published ethanol-stress experiments; review the exact intervention and conditions.,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,https://journals.asm.org/doi/10.1128/AEM.00845-09
+SYM1,Overexpression improved ethanol-stress survival in a specific yeast strain.,Direct experimental evidence reported; conditions and strain matter.,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,https://pmc.ncbi.nlm.nih.gov/articles/PMC4771385/
+HSP12,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+STF2,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+ETP1,Deletion impaired growth under ethanol stress; gain-of-function benefit is not established by this result.,Evidence that the gene contributes to adaptation under ethanol stress.,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,https://doi.org/10.1111/j.1567-1364.2009.00497.x
+HAC1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+PDR18,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+HSP104,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+OLE1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+TPS1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+MSN4,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+GPD1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+YAP1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
+CTT1,Not yet reviewed,Not yet reviewed,Not yet reviewed,Not yet reviewed,Needs investigation,Pending review,
